@@ -13,7 +13,7 @@ func fibonacci(posicao uint) uint {
 
 func main() {
 	fmt.Println("Funções recursivas")
-	posicao := uint(12)
+	posicao := uint(40)
 	// fmt.Println(fibonacci(posicao))
 
 	for i := uint(0); i <= posicao; i++ {
